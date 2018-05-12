@@ -19,6 +19,7 @@
  
 #### Функция SearchEmpty1()
 Определяет клетку заданного типа на поле после заданной
+		
 		static TPoint SearchEmpty1(int Arr[62][62], TPoint st, TPoint end, int d)
 		{
 		    for (; st.y < end.y; st.y++)
@@ -37,6 +38,7 @@
 
 #### Функция SearchEmpty
 Определяет клетку заданного типа на поле после заданной
+		
 		static TPoint SearchEmpty( int Arr[5][5],   TPoint st, TPoint end, int d)
 		{
 		    for (; st.y < end.y; st.y++)
@@ -55,6 +57,7 @@
 
 #### Функция CountEmpty
 Определяет наличие хотя бы пяти свободных клеток после заданной
+		
 		static int CountEmpty(  int y, int x,int Count)
 		{
 		    if ((y < 0) || (x < 0)) return Count-1;      //если вышли за диапазон, то выходим
@@ -85,6 +88,7 @@
 
 #### Фунеция FindSolutions
 Функция поиска решения
+		
 		static void   FindSolutions
 
 ### Алгоритм
